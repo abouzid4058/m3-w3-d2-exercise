@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# build / output
+dist/
+build/
+
+# Sass source maps
+*.css.map
